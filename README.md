@@ -8,7 +8,7 @@ Exploring the intersection of Architecture, AI and Software.
 
 🧠 AI Agents · Web Development · Computer Vision
 
-🌐 Korean · Chinese · Learning English
+🌐 Korean · Chinese · English
 
 ## 🎓 Education
 
